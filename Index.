@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XYZ GYM | Premium Fitness Club</title>
+<meta name="description" content="XYZ GYM in Raipur, Chhattisgarh. Explore fitness facilities and membership information.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --gold: #d4af37;
+  --black: #080808;
+  --panel: #171717;
+  --white: #ffffff;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.6;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #090909;
+  border-bottom: 1px solid #806820;
+  padding: 17px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  background:
+    linear-gradient(90deg, #000 10%, #000b 55%, #0005),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tag {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 8vw, 76px);
+  line-height: 1.1;
+  margin: 18px 0;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.hero p {
+  color: #ddd;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #080808;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 13px 26px;
+  border-radius: 4px;
+  margin-top: 24px;
+}
+
+.btn:hover {
+  background: white;
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.heading {
+  color: var(--gold);
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.subheading {
+  color: #aaa;
+  margin-bottom: 35px;
+}
+
+.about {
+  background: #111;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+  color: #ccc;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(210px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #39301a;
+  border-radius: 8px;
+  padding: 30px 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.card h3 {
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #bbb;
+}
+
+.price {
+  font-size: 29px;
+  color: var(--gold);
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.contact {
+  background: #151515;
+}
+
+.contact p {
+  color: #ccc;
+  margin: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #050505;
+  color: #999;
+  border-top: 1px solid #574719;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 480px;
+    padding: 55px 7%;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">XYZ GYM</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#plans">Plans</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">WELCOME TO XYZ GYM</div>
+
+    <h1>
+      TRAIN HARD.<br>
+      <span class="gold">STAY STRONG.</span>
+    </h1>
+
+    <p>
+      Your fitness journey starts here.
+      Discover a better training experience
+      in Raipur, Chhattisgarh.
+    </p>
+
+    <a href="#plans" class="btn">EXPLORE MEMBERSHIP</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+  <h2 class="heading">ABOUT XYZ GYM</h2>
+
+  <p class="subheading">
+    Fitness. Discipline. Strength.
+  </p>
+
+  <p>
+    Welcome to XYZ GYM, a fitness destination
+    in Raipur, Chhattisgarh. We aim to provide
+    a welcoming environment, quality fitness
+    equipment and professional guidance to help
+    our members work towards their goals.
+  </p>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+  <h2 class="heading">OUR SERVICES</h2>
+
+  <p class="subheading">
+    Everything you need for your fitness journey.
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Strength Training</h3>
+      <p>Equipment and training for strength development.</p>
+    </div>
+
+    <div class="card">
+      <h3>Cardio Training</h3>
+      <p>Cardio equipment and fitness sessions.</p>
+    </div>
+
+    <div class="card">
+      <h3>Personal Training</h3>
+      <p>Individual guidance from qualified trainers.</p>
+    </div>
+
+    <div class="card">
+      <h3>Group Fitness</h3>
+      <p>Enjoy fitness sessions in a group environment.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- MEMBERSHIP -->
+
+<section id="plans" class="about">
+  <h2 class="heading">MEMBERSHIP PLANS</h2>
+
+  <p class="subheading">
+    Choose a membership that suits you.
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>MONTHLY</h3>
+      <div class="price">₹999</div>
+      <p>One month membership</p>
+    </div>
+
+    <div class="card">
+      <h3>QUARTERLY</h3>
+      <div class="price">₹2499</div>
+      <p>Three month membership</p>
+    </div>
+
+    <div class="card">
+      <h3>YEARLY</h3>
+      <div class="price">₹7999</div>
+      <p>Twelve month membership</p>
+    </div>
+
+  </div>
+
+  <p style="margin-top:20px;color:#aaa">
+    Sample prices. Confirm actual rates before publishing.
+  </p>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+  <h2 class="heading">CONTACT XYZ GYM</h2>
+
+  <p>Location: Raipur, Chhattisgarh, India</p>
+  <p>Phone: Add your official gym number</p>
+  <p>Email: Add your gym email</p>
+
+  <a class="btn"
+     href="mailto:yourgym@example.com">
+     EMAIL US
+  </a>
+</section>
+
+<footer>
+  <h3 class="gold">XYZ GYM</h3>
+  <p>Raipur, Chhattisgarh</p>
+  <p>Train Hard. Stay Strong.</p>
+  <br>
+  <p>© 2026 XYZ GYM. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
